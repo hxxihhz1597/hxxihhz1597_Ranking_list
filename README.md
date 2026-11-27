@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-27 11:50 | 2026-W48 | #9 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)<br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub> | 21,857 | +1,269 | TypeScript | [hxxihhz1597/ag-ui](https://github.com/hxxihhz1597/ag-ui) |
 | 2026-11-23 14:50 | 2026-W48 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 10,295 | +3,575 | TypeScript | [hxxihhz1597/modern-web-guidance-src](https://github.com/hxxihhz1597/modern-web-guidance-src) |
 | 2026-11-21 09:20 | 2026-W47 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 9,534 | +5,224 | TypeScript | [hxxihhz1597/modern-web-guidance-src](https://github.com/hxxihhz1597/modern-web-guidance-src) |
 | 2026-11-19 08:10 | 2026-W47 | #9 [anthropics/skills](https://github.com/anthropics/skills)<br><sub>Public repository for Agent Skills</sub> | 197,202 | +4,381 | Python | [hxxihhz1597/skills-1](https://github.com/hxxihhz1597/skills-1) |
