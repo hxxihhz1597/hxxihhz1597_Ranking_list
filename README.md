@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 08:30 | 2026-W48 | #2 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 13,592 | +2,616 | TypeScript | [hxxihhz1597/stitch-skills](https://github.com/hxxihhz1597/stitch-skills) |
 | 2026-11-27 11:50 | 2026-W48 | #9 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)<br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub> | 21,857 | +1,269 | TypeScript | [hxxihhz1597/ag-ui](https://github.com/hxxihhz1597/ag-ui) |
 | 2026-11-23 14:50 | 2026-W48 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 10,295 | +3,575 | TypeScript | [hxxihhz1597/modern-web-guidance-src](https://github.com/hxxihhz1597/modern-web-guidance-src) |
 | 2026-11-21 09:20 | 2026-W47 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 9,534 | +5,224 | TypeScript | [hxxihhz1597/modern-web-guidance-src](https://github.com/hxxihhz1597/modern-web-guidance-src) |
