@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 20:10 | 2026-W49 | #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthe…</sub> | 77,870 | +4,898 | Python | [hxxihhz1597/last30days-skill](https://github.com/hxxihhz1597/last30days-skill) |
 | 2026-11-29 09:50 | 2026-W48 | #5 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 57,088 | +2,117 | Go | [hxxihhz1597/open-code-review](https://github.com/hxxihhz1597/open-code-review) |
 | 2026-11-28 08:30 | 2026-W48 | #2 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 13,592 | +2,616 | TypeScript | [hxxihhz1597/stitch-skills](https://github.com/hxxihhz1597/stitch-skills) |
 | 2026-11-27 11:50 | 2026-W48 | #9 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)<br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub> | 21,857 | +1,269 | TypeScript | [hxxihhz1597/ag-ui](https://github.com/hxxihhz1597/ag-ui) |
