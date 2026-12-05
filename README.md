@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 22:30 | 2026-W49 | #7 [stablyai/orca](https://github.com/stablyai/orca)<br><sub>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available…</sub> | 157,631 | +14,211 | TypeScript | [hxxihhz1597/orca](https://github.com/hxxihhz1597/orca) |
 | 2026-12-02 08:30 | 2026-W49 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator)<br><sub>The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share wi…</sub> | 16,062 | +1,222 | TypeScript | [hxxihhz1597/plannotator](https://github.com/hxxihhz1597/plannotator) |
 | 2026-11-30 20:10 | 2026-W49 | #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthe…</sub> | 77,870 | +4,898 | Python | [hxxihhz1597/last30days-skill](https://github.com/hxxihhz1597/last30days-skill) |
 | 2026-11-29 09:50 | 2026-W48 | #5 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 57,088 | +2,117 | Go | [hxxihhz1597/open-code-review](https://github.com/hxxihhz1597/open-code-review) |
