@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 11:40 | 2026-W50 | #2 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let…</sub> | 135,958 | +5,939 | — | [hxxihhz1597/awesome-design-md](https://github.com/hxxihhz1597/awesome-design-md) |
 | 2026-12-06 13:30 | 2026-W49 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | 2,045 | +864 | Lean | [hxxihhz1597/formal-math](https://github.com/hxxihhz1597/formal-math) |
 | 2026-12-05 22:30 | 2026-W49 | #7 [stablyai/orca](https://github.com/stablyai/orca)<br><sub>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available…</sub> | 157,631 | +14,211 | TypeScript | [hxxihhz1597/orca](https://github.com/hxxihhz1597/orca) |
 | 2026-12-02 08:30 | 2026-W49 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator)<br><sub>The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share wi…</sub> | 16,062 | +1,222 | TypeScript | [hxxihhz1597/plannotator](https://github.com/hxxihhz1597/plannotator) |
