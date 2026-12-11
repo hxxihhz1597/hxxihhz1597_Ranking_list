@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 21:20 | 2026-W50 | #9 [Infisical/infisical](https://github.com/Infisical/infisical)<br><sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</sub> | 33,716 | +2,610 | TypeScript | [hxxihhz1597/infisical](https://github.com/hxxihhz1597/infisical) |
 | 2026-12-10 22:50 | 2026-W50 | #5 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let…</sub> | 138,536 | +7,360 | — | [hxxihhz1597/awesome-design-md](https://github.com/hxxihhz1597/awesome-design-md) |
 | 2026-12-08 14:40 | 2026-W50 | #7 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)<br><sub>AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链…</sub> | 23,126 | +3,834 | Python | [hxxihhz1597/autoclip](https://github.com/hxxihhz1597/autoclip) |
 | 2026-12-07 11:40 | 2026-W50 | #2 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let…</sub> | 135,958 | +5,939 | — | [hxxihhz1597/awesome-design-md](https://github.com/hxxihhz1597/awesome-design-md) |
