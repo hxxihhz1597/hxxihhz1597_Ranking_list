@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 13:20 | 2026-W51 | #6 [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br><sub>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</sub> | 26,412 | +11,510 | Rust | [hxxihhz1597/Argus](https://github.com/hxxihhz1597/Argus) |
 | 2026-12-17 13:50 | 2026-W51 | #3 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)<br><sub>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images…</sub> | 18,758 | +12,710 | TypeScript | [hxxihhz1597/Hentai-Park](https://github.com/hxxihhz1597/Hentai-Park) |
 | 2026-12-15 13:50 | 2026-W51 | #6 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 7,174 | +3,262 | C++ | [hxxihhz1597/basalt](https://github.com/hxxihhz1597/basalt) |
 | 2026-12-11 21:20 | 2026-W50 | #9 [Infisical/infisical](https://github.com/Infisical/infisical)<br><sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</sub> | 33,716 | +2,610 | TypeScript | [hxxihhz1597/infisical](https://github.com/hxxihhz1597/infisical) |
