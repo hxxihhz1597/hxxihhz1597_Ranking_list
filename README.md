@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 10:40 | 2026-W52 | #2 [openai/plugins](https://github.com/openai/plugins)<br><sub>OpenAI Plugins</sub> | 12,461 | +3,746 | JavaScript | [hxxihhz1597/plugins](https://github.com/hxxihhz1597/plugins) |
 | 2026-12-20 20:00 | 2026-W51 | #10 [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)<br><sub>Kronos: A Foundation Model for the Language of Financial Markets</sub> | 50,342 | +1,443 | Python | [hxxihhz1597/Kronos](https://github.com/hxxihhz1597/Kronos) |
 | 2026-12-19 13:30 | 2026-W51 | #6 [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br><sub>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</sub> | 26,423 | +11,510 | Rust | [hxxihhz1597/Argus](https://github.com/hxxihhz1597/Argus) |
 | 2026-12-19 13:20 | 2026-W51 | #6 [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br><sub>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</sub> | 26,412 | +11,510 | Rust | [hxxihhz1597/Argus](https://github.com/hxxihhz1597/Argus) |
