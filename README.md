@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 21:50 | 2026-W52 | #7 [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br><sub>"Vibe-Trading: Your Personal Trading Agent"</sub> | 43,840 | +3,482 | Python | [hxxihhz1597/Vibe-Trading](https://github.com/hxxihhz1597/Vibe-Trading) |
 | 2026-12-24 08:20 | 2026-W52 | #9 [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)<br><sub>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</sub> | 8,580 | +2,748 | Python | [hxxihhz1597/reverse-api-engineer](https://github.com/hxxihhz1597/reverse-api-engineer) |
 | 2026-12-21 10:40 | 2026-W52 | #2 [openai/plugins](https://github.com/openai/plugins)<br><sub>OpenAI Plugins</sub> | 12,461 | +3,746 | JavaScript | [hxxihhz1597/plugins](https://github.com/hxxihhz1597/plugins) |
 | 2026-12-20 20:00 | 2026-W51 | #10 [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)<br><sub>Kronos: A Foundation Model for the Language of Financial Markets</sub> | 50,342 | +1,443 | Python | [hxxihhz1597/Kronos](https://github.com/hxxihhz1597/Kronos) |
