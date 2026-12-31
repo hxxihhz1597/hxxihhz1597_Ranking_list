@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 16:40 | 2026-W53 | #3 [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)<br><sub>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</sub> | 16,432 | +7,506 | Python | [hxxihhz1597/reverse-api-engineer](https://github.com/hxxihhz1597/reverse-api-engineer) |
 | 2026-12-30 20:10 | 2026-W53 | #8 [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br><sub>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft c…</sub> | 9,515 | +2,594 | Python | [hxxihhz1597/linkedin-skills](https://github.com/hxxihhz1597/linkedin-skills) |
 | 2026-12-27 22:30 | 2026-W52 | [google/GNM](https://github.com/google/GNM)<br><sub>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</sub> | 10,405 | +7,764 | Python | [hxxihhz1597/GNM](https://github.com/hxxihhz1597/GNM) |
 | 2026-12-26 21:50 | 2026-W52 | #7 [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br><sub>"Vibe-Trading: Your Personal Trading Agent"</sub> | 43,840 | +3,482 | Python | [hxxihhz1597/Vibe-Trading](https://github.com/hxxihhz1597/Vibe-Trading) |
